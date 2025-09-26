@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  .tamil-text {
+    font-family: 'Noto Sans Tamil', sans-serif;
+  }
+}
+
+@layer components {
+  .planet-cell {
+    @apply bg-gradient-to-br from-vedic-dark to-gray-800 rounded-xl p-4 shadow-lg border border-gray-700 hover:border-vedic-gold transition-all duration-300;
+  }
+  
+  .clock-dial {
+    @apply relative w-16 h-16 mx-auto mb-3;
+  }
+  
+  .clock-hand {
+    @apply absolute w-0.5 bg-vedic-gold origin-bottom transition-all duration-1000 ease-out;
+    transform-origin: bottom center;
+  }
+  
+  .planet-icon {
+    @apply w-8 h-8 mx-auto mb-2 transition-all duration-300;
+  }
+  
+  .language-toggle {
+    @apply bg-vedic-dark border border-vedic-gold text-vedic-gold px-4 py-2 rounded-lg hover:bg-vedic-gold hover:text-vedic-dark transition-all duration-300;
+  }
+  
+  .language-toggle.active {
+    @apply bg-vedic-gold text-vedic-dark;
+  }
+}
